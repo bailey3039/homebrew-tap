@@ -13,9 +13,17 @@ csv-cleaner messy.csv -o cleaned.csv
 Trims whitespace, drops empty rows, removes duplicate rows, and lowercases
 email columns. Runs locally with Python 3.10+; no uploads, no dependencies.
 
+Also available from the package registries:
+
+```bash
+pip install csv-cleaner-lite    # https://pypi.org/project/csv-cleaner-lite/
+cargo install csv-cleaner-lite  # https://crates.io/crates/csv-cleaner-lite
+```
+
 ### Free lite vs full toolkit
 
 This tap installs the free lite CLI (single-file cleaner above).
+
 The full CSV Cleaner Toolkit ($19) adds the browser tool suite
 (delimiter conversion, column extract/reorder, merge/split, find-replace,
 and more): https://payhip.com/b/QKy7D?utm_campaign=homebrew_csv
