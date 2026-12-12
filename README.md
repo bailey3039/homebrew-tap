@@ -29,3 +29,5 @@ The full CSV Cleaner Toolkit ($19) adds the browser tool suite
 and more): https://payhip.com/b/QKy7D?utm_campaign=homebrew_csv
 
 This is a third-party tap, not part of homebrew-core.
+
+Bundle: InvoiceSheet + CSV Cleaner Toolkit $39 https://bailey3039.gumroad.com/l/pfjeif?utm_source=github&utm_medium=referral&utm_campaign=bundle_cross_sell
