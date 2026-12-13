@@ -3,8 +3,8 @@ class InvoicesheetLite < Formula
 
   desc "Convert up to 10 invoice PDFs per run to an Excel workbook locally (free lite)"
   homepage "https://payhip.com/b/RpDMK?utm_campaign=homebrew_invoice"
-  url "https://files.pythonhosted.org/packages/2d/cc/f0195a67d3075337f20fb74a96e5ab0bdb7179088975b4f4df06431fda7c/invoicesheet_lite-0.1.0.tar.gz"
-  sha256 "ff837c9fea67d1a10d00f81ca8bcc6fce074a8822e4a3f28d4bb0ab1ddf29e15"
+  url "https://files.pythonhosted.org/packages/dc/34/993a4467a850f69bab837f67f8ad95ff1ff541e04812b31921e647750eb2/invoicesheet_lite-0.1.1.tar.gz"
+  sha256 "151de65a17daba9eca6123630b2d98de5dcec431a2d77e6a139aef39d68b92ba"
   license "MIT"
 
   depends_on "python@3.12"
